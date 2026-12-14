@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en" class="motion">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Alok Yadav — Computer Science Student</title>
+  <meta name="description" content="Alok Yadav, first-year B.Tech CSE student at Bennett University. Explore my portraits and interactive code experiment.">
+  <meta name="theme-color" content="#000000">
+  <link rel="preload" as="image" href="assets/signature.png">
+  <link rel="icon" href="assets/ay.svg">
+  <link rel="preload" as="font" href="assets/anton.ttf" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div id="shutter" aria-hidden="true">
+    <svg class="intro-sign" viewBox="43 1 293 186" fill="none">
+      <path pathLength="1" d="M59 177 Q93 111 95 70 C96 41 76 31 63 31 C27 30 102 112 121 131 Q153 164 107 162 Q74 165 93 140 Q155 60 153 26 Q145 6 142 33 C139 90 151 125 167 132 C174 136 176 110 183 133 S194 155 201 127 C209 96 246 3 211 0 C212 24 250 125 242 143 M243 142 Q258 115 287 104 Q284 114 258 143 Q297 132 325 159" stroke="#f5f5f5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+
+  <aside id="player" aria-label="Song player" hidden>
+    <div class="musicbar">
+      <a href="https://open.spotify.com/track/5GbVzc6Ex5LYlLJqzRQhuy" target="_blank" rel="noopener noreferrer">Open in Spotify</a>
+      <button id="hideSong" aria-label="Minimize player">Minimize</button>
+    </div>
+    <div id="embed"></div>
+  </aside>
+
+  <dialog id="navigation" aria-label="Main menu">
+    <div class="navtop">
+      <img src="assets/ay.svg" alt="AY">
+      <div class="actions">
+        <button id="motion" aria-pressed="true"><span class="motion-icon" aria-hidden="true"></span><span id="motionText">Motion on</span></button>
+        <button class="pill close">Close <span class="cross"></span></button>
+      </div>
+    </div>
+    <nav>
+      <a href="#home">Home</a><a href="#about">About me</a><a href="#gallery">Gallery</a><a href="#play">Playground</a>
+    </nav>
+    <div class="socials" role="group" aria-label="Social profiles">
+      <a href="https://www.instagram.com/wvalok/?hl=en" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.6" r="1.2"/></svg>Instagram</a>
+      <a href="https://www.linkedin.com/in/alokyadav-" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM5 9h3v10H5zm1.5-4.8a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5ZM10 9h2.9v1.38c.6-.95 1.6-1.64 3.07-1.64 2.96 0 3.53 1.89 3.53 4.53V19h-3.05v-5.08c0-1.14-.02-2.58-1.57-2.58-1.6 0-1.83 1.23-1.83 2.5V19H10Z"/></svg>LinkedIn</a>
+      <a href="https://github.com/wvalok" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2c-3.07.67-3.71-1.3-3.71-1.3-.5-1.28-1.22-1.62-1.22-1.62-1-.68.07-.67.07-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.58 1.2 3.21.91.1-.71.38-1.2.7-1.47-2.44-.28-5-1.22-5-5.44 0-1.2.42-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.91 0 0 .92-.3 3.03 1.12a10.5 10.5 0 0 1 5.52 0c2.1-1.42 3.02-1.12 3.02-1.12.6 1.51.23 2.63.11 2.91.71.77 1.13 1.75 1.13 2.95 0 4.23-2.57 5.16-5.01 5.43.39.34.74 1 .74 2.04v2.98c0 .3.2.64.76.53A11 11 0 0 0 12 1Z"/></svg>GitHub</a>
+    </div>
+  </dialog>
+
+  <main>
+    <section id="home" aria-label="Introduction">
+      <div id="signature" aria-hidden="true"></div>
+      <div class="cover">
+        <header>
+          <a href="#home" aria-label="Alok Yadav home" class="mark"><img src="assets/ay.svg" alt="AY"></a>
+          <div class="actions">
+            <button id="sound" title="Mystery of Love by Sufjan Stevens" aria-controls="player" aria-expanded="false">
+              <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="music-copy"><span id="soundText">Mystery of Love</span><small>Sufjan Stevens</small></span>
+            </button>
+            <button id="menu" class="pill" aria-controls="navigation" aria-expanded="false">Menu <span class="burger"></span></button>
+          </div>
+        </header>
+
+        <section class="story" aria-label="A message from Alok">
+          <div class="paper">
+            <svg class="contours" viewBox="0 0 1440 900" fill="none" stroke="currentColor" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <path id="ridge" d="M-200 178C124 313 94-11 332-82S709 96 637 230C560 370 377 244 243 361S228 556-36 569S-85 740-242 743"/>
+              <use href="#ridge" transform="translate(-42 -62)"/>
+              <use href="#ridge" transform="translate(-83 -124)"/>
+              <path id="shore" d="M830-160C623 97 1067 127 1001 297S851 404 980 540S1311 534 1419 786Q1550 1029 1737 842"/>
+              <use href="#shore" transform="translate(80 -60)"/>
+              <use href="#shore" transform="translate(164 -137)"/>
+              <use href="#shore" transform="translate(258 -210)"/>
+              <path id="coast" d="M-87 820C244 942 280 597 536 573S725 668 907 728S1067 914 1165 1035"/>
+              <use href="#coast" transform="translate(-10 64)"/>
+              <use href="#coast" transform="translate(-20 132)"/>
+              <use href="#coast" transform="translate(-30 204)"/>
+            </svg>
+            <div class="message-label"><img alt="" src="assets/ay.svg">A message from Alok</div>
+            <div class="statement" role="img" aria-label="I want to build software that makes people curious.">
+              <div class="line-one" aria-hidden="true"><div><span>I want to build software</span><span>I want to build software</span><span>I want to build software</span><span>I want to build software</span></div></div>
+              <div class="line-two" aria-hidden="true"><div><span>That makes people curious.</span><span>That makes people curious.</span><span>That makes people curious.</span><span>That makes people curious.</span></div></div>
+            </div>
+            <div class="still-photo"><img src="assets/alok.png" alt="Alok in profile"></div>
+          </div>
+          <svg class="sky-sign" role="img" aria-label="Alok Yadav’s signature" viewBox="43 1 293 186">
+            <defs>
+              <filter id="sky-sign-color" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+                <feColorMatrix type="matrix" values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1   -1 0 0 0 1"/>
+              </filter>
+              <mask id="sky-sign-trace" maskUnits="userSpaceOnUse" x="42" y="2" width="296" height="186">
+                <path pathLength="1" d="M59 177 Q93 111 95 70 C96 41 76 31 63 31 C27 30 102 112 121 131 Q153 164 107 162 Q74 165 93 140 Q155 60 153 26 Q145 6 142 33 C139 90 151 125 167 132 C174 136 176 110 183 133 S194 155 201 127 C209 96 246 3 211 0 C212 24 250 125 242 143 M243 142 Q258 115 287 104 Q284 114 258 143 Q297 132 325 159" fill="none" stroke="white" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+              </mask>
+            </defs>
+            <image href="assets/signature.png" x="0" y="0" width="381" height="219" filter="url(#sky-sign-color)" mask="url(#sky-sign-trace)"/>
+          </svg>
+        </section>
+
+        <div class="scenery">
+          <div class="layer profile active"><img src="assets/alok.png" alt="Alok Yadav in profile against the sky" fetchpriority="high"></div>
+        </div>
+
+        <div class="intro">
+          <p class="label"><span class="slashes" aria-hidden="true"></span>Computer Science Student</p>
+          <h1 aria-label="Alok Yadav">
+            <span aria-hidden="true">Alok<svg viewBox="0 -2 416 104" preserveAspectRatio="none" fill="currentColor" fill-rule="evenodd">
+              <path d="M0 100 30 0H62L92 100H62L58 84H33L29 100ZM38 63H53L45.5 31Z"/>
+              <path d="M96 0H124V76H163V100H96Z"/>
+              <path d="M209-2C238-2 256 17 256 50S238 102 209 102 162 83 162 50 180-2 209-2ZM209 22C196 22 191 32 191 50S196 78 209 78 227 68 227 50 222 22 209 22Z"/>
+              <path d="M261 0H289V38L316 0H349L315 44L350 100H316L296 66L289 75V100H261Z"/>
+            </svg></span>
+            <span aria-hidden="true">Yadav<svg viewBox="0 0 416 100" preserveAspectRatio="none" fill="currentColor" fill-rule="evenodd">
+              <path d="M0 0H32L47 35L62 0H93L61 62V100H33V62Z"/>
+              <path d="M69 100 99 0H131L161 100H131L127 84H102L98 100ZM107 63H122L114.5 31Z"/>
+              <path d="M165 0H205C238 0 254 19 254 50S238 100 205 100H165ZM193 24V76H203C218 76 225 68 225 50S218 24 203 24Z"/>
+              <path d="M250 100 280 0H312L342 100H312L308 84H283L279 100ZM288 63H303L295.5 31Z"/>
+              <path d="M322 0H353L369 65L385 0H416L385 100H353Z"/>
+            </svg></span>
+          </h1>
+        </div>
+
+        <div class="base">
+          <a class="explore label" href="#signature"><span class="mouse" aria-hidden="true"></span>Scroll to explore</a>
+          <div class="socials cover-links" role="group" aria-label="Social profiles">
+            <a href="https://www.instagram.com/wvalok/?hl=en" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.6" r="1.2"/></svg></a>
+            <a href="https://www.linkedin.com/in/alokyadav-" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM5 9h3v10H5zm1.5-4.8a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5ZM10 9h2.9v1.38c.6-.95 1.6-1.64 3.07-1.64 2.96 0 3.53 1.89 3.53 4.53V19h-3.05v-5.08c0-1.14-.02-2.58-1.57-2.58-1.6 0-1.83 1.23-1.83 2.5V19H10Z"/></svg></a>
+            <a href="https://github.com/wvalok" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2c-3.07.67-3.71-1.3-3.71-1.3-.5-1.28-1.22-1.62-1.22-1.62-1-.68.07-.67.07-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.58 1.2 3.21.91.1-.71.38-1.2.7-1.47-2.44-.28-5-1.22-5-5.44 0-1.2.42-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.91 0 0 .92-.3 3.03 1.12a10.5 10.5 0 0 1 5.52 0c2.1-1.42 3.02-1.12 3.02-1.12.6 1.51.23 2.63.11 2.91.71.77 1.13 1.75 1.13 2.95 0 4.23-2.57 5.16-5.01 5.43.39.34.74 1 .74 2.04v2.98c0 .3.2.64.76.53A11 11 0 0 0 12 1Z"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="portrait">
+        <button data-image="1" aria-label="Open mirror portrait"><img src="assets/mirror.png" alt="Alok taking a mirror selfie in a white shirt"></button>
+      </div>
+      <div class="bio">
+        <div class="label"><span class="slashes"></span>About me</div>
+        <h2>Hi, I’m Alok<span>.</span></h2>
+        <p>I’m a first-year B.Tech student studying Computer Science and Engineering at <strong>Bennett University</strong>.</p>
+        <p>I want to build software that makes people ask, “Wait, how did you do that?” My favorite part is showing them the code.</p>
+        <p>My debugging routine? Blame the compiler, make coffee, find the typo.</p>
+        <a href="#play" class="pill">Open playground</a>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="stage">
+        <div class="section-title"><h2>Gallery</h2><p class="label">Self-portraits</p></div>
+        <div class="grid">
+          <button data-image="0"><span><img loading="lazy" src="assets/alok.png" alt="Alok against a cloudy sky"></span><b>Skyline</b>View portrait</button>
+          <button data-image="1"><span><img loading="lazy" src="assets/mirror.png" alt="Mirror portrait in a white shirt"></span><b>Reflection</b>View portrait</button>
+        </div>
+        <div class="film-line" aria-hidden="true"><div class="film-progress"></div></div>
+      </div>
+    </section>
+
+    <section id="play">
+      <div class="playhead"><h2>Playground</h2><button id="switch" class="pill">Change text</button></div>
+      <canvas id="dots" aria-label="Interactive dots spelling ALOK"></canvas>
+      <p class="label"><span class="slashes"></span>Move or drag across the letters</p>
+    </section>
+  </main>
+
+  <footer>
+    <h2>Find me online<span>.</span></h2>
+    <div class="socials" role="group" aria-label="Social profiles">
+      <a href="https://www.instagram.com/wvalok/?hl=en" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.6" r="1.2"/></svg>Instagram</a>
+      <a href="https://www.linkedin.com/in/alokyadav-" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M4 2h16a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2ZM5 9h3v10H5zm1.5-4.8a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5ZM10 9h2.9v1.38c.6-.95 1.6-1.64 3.07-1.64 2.96 0 3.53 1.89 3.53 4.53V19h-3.05v-5.08c0-1.14-.02-2.58-1.57-2.58-1.6 0-1.83 1.23-1.83 2.5V19H10Z"/></svg>LinkedIn</a>
+      <a href="https://github.com/wvalok" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1a11 11 0 0 0-3.48 21.44c.55.1.75-.24.75-.53v-2c-3.07.67-3.71-1.3-3.71-1.3-.5-1.28-1.22-1.62-1.22-1.62-1-.68.07-.67.07-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.58 1.2 3.21.91.1-.71.38-1.2.7-1.47-2.44-.28-5-1.22-5-5.44 0-1.2.42-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.91 0 0 .92-.3 3.03 1.12a10.5 10.5 0 0 1 5.52 0c2.1-1.42 3.02-1.12 3.02-1.12.6 1.51.23 2.63.11 2.91.71.77 1.13 1.75 1.13 2.95 0 4.23-2.57 5.16-5.01 5.43.39.34.74 1 .74 2.04v2.98c0 .3.2.64.76.53A11 11 0 0 0 12 1Z"/></svg>GitHub</a>
+    </div>
+    <div class="footline"><img src="assets/ay.svg" alt="AY"><span>© 2026 Alok Yadav</span><a href="#home">Back to top</a></div>
+  </footer>
+
+  <dialog id="viewer" aria-label="Image viewer">
+    <button class="pill close">Close <span class="cross"></span></button>
+    <img id="full" alt="">
+    <div class="controls"><button id="prev">Previous</button><span id="caption" aria-live="polite"></span><button id="next">Next</button></div>
+  </dialog>
+</body>
+</html>
